@@ -2,6 +2,8 @@
 
 Autonomous multi-agent quant skills, reliability guardrails, and behavioral contracts powering the **Pierre Quant** and **OpenClaw Swarm** platforms.
 
+> **Public OSINT Terminal:** Research and telemetry workflows connect to **[PeerOSINT](https://peerosint.ca/)** — view live platform modules and **[Intelligence Briefs](https://peerosint.ca/briefs/)**.
+
 ---
 
 ## 🎯 Repository Purpose
